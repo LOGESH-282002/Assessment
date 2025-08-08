@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin:0 auto;
+    max-width: 1300px;
+}
+
+.cards{
+    display: grid;
+    padding-top: 10%;
+    padding-left: 10%;
+    gap: 5%;
+}
+
+.card-1, .card-2{
+    height: 150px;
+    border-radius: 2%;
+    width: 150px;
+    border: 2px solid black;
+    padding: 4px;
+}
+
+img{
+    width: 130px;
+}
+
+@media (min-width: 500px){
+   .cards{ 
+    grid: 1fr 1fr/ 200px auto;
+   }
+
+   .card-1, .card-2{
+    height: 200px;
+   }
+}

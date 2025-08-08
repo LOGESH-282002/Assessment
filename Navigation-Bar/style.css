@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0 auto;
+    max-width: 1300px;
+}
+
+header{
+    height: 40%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.profile{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile img{
+    width: 30px;
+}
+
+.logo svg{
+    width: 50px;
+}
+
+@media (max-width: 768px){
+.menu{
+    display: none;
+}
+
+}
